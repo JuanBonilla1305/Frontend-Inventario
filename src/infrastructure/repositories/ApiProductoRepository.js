@@ -3,7 +3,7 @@ import { Producto } from "../../domain/entities/Producto.js";
 export class ApiProductoRepository {
   constructor() {
     // La URL de tu backend unificado
-    this.apiUrl = "http://localhost:3000/api/productos";
+    this.apiUrl = "https://animales-backend.onrender.com/api/productos";
   }
 
   async getAll() {
